@@ -1,4 +1,4 @@
-# Ensamblador IA-32 en Java (Etapas 3, 4 y 5)
+# Ensamblador IA-32 en Java
 
 ## Estructura del Proyecto
 - `src/ensamblador/archivos/`: Lectura de archivos fuente `.asm` (`GestorArchivos`, `LineaFuente`).
